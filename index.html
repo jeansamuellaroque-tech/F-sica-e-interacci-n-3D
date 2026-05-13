@@ -1,31 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Games FPS - Three.js</title>
-    <link rel="stylesheet" href="./assets/css/main.css" />
+  <meta charset="UTF-8">
+  <title>War FPS</title>
+  <link rel="stylesheet" href="./assets/css/main.css">
 </head>
+
 <body>
 
-    <div id="info">
-        Three.js FPS Demo<br>
-        MOUSE para mirar alrededor y lanzar esferas<br>
-        WASD para moverse y ESPACIO para saltar
-    </div>
+<div id="hud">
+  Score: <span id="score">0</span>
+</div>
 
-    <div id="container"></div>
+<div id="winScreen">YOU WIN!</div>
 
-    <script type="importmap">
-    {
-        "imports": {
-            "three": "./assets/build/three.module.js",
-            "three/addons/": "./assets/jsm/"
-        }
-    }
-    </script>
+<div id="crosshair"></div>
 
-    <script type="module" src="./assets/js/main.js"></script>
+<div id="container"></div>
+
+<script type="importmap">
+{
+  "imports": {
+    "three": "./assets/build/three.module.js",
+    "three/addons/": "./assets/jsm/"
+  }
+}
+</script>
+
+<script type="module" src="./assets/js/main.js"></script>
 
 </body>
 </html>
